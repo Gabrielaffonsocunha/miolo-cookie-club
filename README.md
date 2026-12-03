@@ -2,6 +2,12 @@
 
 Site demonstrativo de uma marca fictícia de cookies artesanais e café, criado com HTML, CSS e JavaScript puro. A direção visual usa fotografia de produto original para este projeto, paleta de forno e chocolate, tipografia expressiva e pequenos detalhes desenhados à mão.
 
+## Prévia do site
+
+![Prévia visual da página inicial do Miolo Cookie Club](assets/preview-home.webp)
+
+A imagem mostra a identidade visual e a composição da página inicial do projeto.
+
 ## O que dá para experimentar
 
 - Vitrine de cookies com filtros por categoria.
@@ -29,6 +35,7 @@ styles.css                  identidade visual e comportamento responsivo
 app.js                      filtros, sacola e interações
 assets/cookie-hero.webp     foto principal demonstrativa
 assets/cookie-collection.webp fotos da vitrine
+assets/preview-home.webp   prévia visual para o GitHub
 ```
 
 ## Observações
