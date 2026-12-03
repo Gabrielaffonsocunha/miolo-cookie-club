@@ -2,192 +2,95 @@
 <html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f4f3ef" />
-    <meta name="description" content="Lume Capital — uma visão clara e sofisticada do seu patrimônio." />
-    <title>Lume Capital — Visão patrimonial</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#211a17" />
+    <meta name="description" content="Miolo Cookie Club — cookies artesanais, café passado e uma pausa do jeito certo." />
+    <title>Miolo Cookie Club — uma fornada muda o dia</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
     <script src="app.js" defer></script>
   </head>
   <body>
-    <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.8"/><rect x="14" y="3" width="7" height="7" rx="1.8"/><rect x="3" y="14" width="7" height="7" rx="1.8"/><rect x="14" y="14" width="7" height="7" rx="1.8"/></symbol>
-      <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M7 15l4-4 3 2 5-7"/><path d="M15 6h4v4"/></symbol>
-      <symbol id="i-wallet" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="2.5"/><path d="M3 9h18M16 15h.01M7 5V3h11"/></symbol>
-      <symbol id="i-arrows" viewBox="0 0 24 24"><path d="M7 7h13l-3-3M17 17H4l3 3M20 7l-4 4M4 17l4-4"/></symbol>
-      <symbol id="i-file" viewBox="0 0 24 24"><path d="M13 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10Z"/><path d="M13 3v7h7M8 15h8M8 18h6"/></symbol>
-      <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.3 1-1.3 2.3-1.6-.6a8 8 0 0 1-1.7 1l-.3 1.7h-2.7l-.3-1.7a8 8 0 0 1-1.7-1l-1.6.6-1.3-2.3 1.3-1a8 8 0 0 1 0-2l-1.3-1 1.3-2.3 1.6.6a8 8 0 0 1 1.7-1l.3-1.7h2.7l.3 1.7a8 8 0 0 1 1.7 1l1.6-.6 1.3 2.3-1.3 1a8 8 0 0 1 0 2Z" transform="translate(-2 -2)"/></symbol>
-      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></symbol>
-      <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></symbol>
-      <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
-      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
-      <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
-      <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
-      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></symbol>
-      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
-      <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
-      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
-    </svg>
+    <div class="announcement"><span>FEITO EM PEQUENAS FORNADAS</span><i></i><span>ENTREGA NA ILHA E NO RIO</span><i></i><span>CAFÉ PASSADO NA HORA</span></div>
+    <header class="site-header">
+      <a class="wordmark" href="#inicio" aria-label="Miolo Cookie Club — início">
+        <span class="wordmark-cookie" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        <span class="wordmark-type">miolo<small>COOKIE CLUB</small></span>
+      </a>
+      <button class="mobile-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+      <nav class="main-nav" id="main-nav" aria-label="Menu principal">
+        <a href="#cookies">NOSSOS COOKIES</a><a href="#historia">NOSSA COZINHA</a><a href="#presentes">PRESENTES</a>
+      </nav>
+      <button class="bag-button" id="open-cart" aria-label="Abrir sacola"><span class="bag-label">SACOLA</span><span class="bag-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5h14l1 12H4l1-12Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg><b id="cart-count">0</b></span></button>
+    </header>
 
-    <div class="app-shell">
-      <aside class="sidebar" id="sidebar">
-        <a class="brand" href="#inicio" aria-label="Lume Capital, início">
-          <span class="brand-mark"><span></span><span></span><span></span></span>
-          <span class="brand-name">lume<span>capital</span></span>
-        </a>
-
-        <div class="workspace-switcher">
-          <div class="workspace-avatar">GC</div>
-          <div class="workspace-copy"><span class="eyebrow">ESPAÇO PESSOAL</span><strong>Patrimônio</strong></div>
-          <span class="switch-chevron">⌄</span>
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-texture" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="little-star">✳</span> COOKIE QUENTINHO. DIA MELHOR.</p>
+          <h1>O cookie<br>que pede<br><em>guardanapo.</em></h1>
+          <p class="hero-description">Casquinha crocante, centro macio e chocolate sem economia. A gente faz. Você tenta dividir.</p>
+          <div class="hero-actions"><a class="button button-orange" href="#cookies">ESCOLHER MEUS COOKIES <span>↗</span></a><a class="story-link" href="#historia">Conheça nossa cozinha <span>↓</span></a></div>
+          <div class="hero-note"><span class="note-seal">100%<small>feito à mão</small></span><span>ASSADO HOJE<br><strong>ENTREGUE COM CARINHO</strong></span></div>
         </div>
-
-        <div class="nav-label">VISÃO GERAL</div>
-        <nav class="main-nav" aria-label="Navegação principal">
-          <button class="nav-item active" data-section="Visão geral"><svg><use href="#i-grid"/></svg><span>Visão geral</span></button>
-          <button class="nav-item" data-section="Investimentos"><svg><use href="#i-chart"/></svg><span>Investimentos</span><span class="nav-count">4</span></button>
-          <button class="nav-item" data-section="Contas"><svg><use href="#i-wallet"/></svg><span>Contas</span></button>
-          <button class="nav-item" data-section="Movimentações"><svg><use href="#i-arrows"/></svg><span>Movimentações</span></button>
-        </nav>
-        <div class="nav-label nav-label-spaced">GESTÃO</div>
-        <nav class="main-nav" aria-label="Gestão">
-          <button class="nav-item" data-section="Relatórios"><svg><use href="#i-file"/></svg><span>Relatórios</span></button>
-          <button class="nav-item" data-section="Configurações"><svg><use href="#i-settings"/></svg><span>Configurações</span></button>
-        </nav>
-
-        <div class="sidebar-bottom">
-          <div class="advisor-card">
-            <div class="advisor-top"><span class="advisor-dot"></span><span>PLANEJAMENTO</span><svg><use href="#i-arrow-up"/></svg></div>
-            <strong>Um passo de cada vez.</strong>
-            <p>Organize seus objetivos e acompanhe sua evolução.</p>
-            <button class="text-button" data-toast="Seu espaço de planejamento está pronto para personalizar.">Explorar planejamento <svg><use href="#i-chevron"/></svg></button>
-          </div>
-          <button class="profile-button" data-toast="Perfil de demonstração de Gabriel Cunha.">
-            <span class="profile-avatar">GC</span><span class="profile-copy"><strong>Gabriel Cunha</strong><small>Conta demonstrativa</small></span><span class="profile-more">···</span>
-          </button>
+        <div class="hero-art" aria-label="Cookie artesanal de chocolate e pistache">
+          <div class="scribble scribble-left" aria-hidden="true">feito<br>de verdade</div>
+          <svg class="hero-spark spark-one" viewBox="0 0 62 62" aria-hidden="true"><path d="M31 2c0 19-10 29-29 29 19 0 29 10 29 29 0-19 10-29 29-29C41 31 31 21 31 2Z"/></svg>
+          <svg class="hero-spark spark-two" viewBox="0 0 62 62" aria-hidden="true"><path d="M31 2c0 19-10 29-29 29 19 0 29 10 29 29 0-19 10-29 29-29C41 31 31 21 31 2Z"/></svg>
+          <div class="hero-stamp"><span>UM TANTO</span><strong>DE<br>AFETO</strong><span>EM CADA MORDIDA</span></div>
+          <img src="assets/cookie-hero.webp" alt="Cookie de chocolate e pistache partido ao meio, com recheio macio" fetchpriority="high" />
+          <div class="hero-caption"><span>01 / 04</span><i></i><span>O CLÁSSICO DA CASA</span></div>
         </div>
-      </aside>
+        <a class="scroll-cue" href="#cookies" aria-label="Descer para os cookies"><span>DESCE AÍ</span><b>↓</b></a>
+      </section>
 
-      <main class="main-content" id="inicio">
-        <header class="topbar">
-          <button class="icon-button mobile-menu" id="menu-toggle" aria-label="Abrir menu"><svg><use href="#i-menu"/></svg></button>
-          <div class="breadcrumb"><span>Espaço pessoal</span><svg><use href="#i-chevron"/></svg><strong>Visão geral</strong></div>
-          <div class="topbar-actions">
-            <label class="search-box"><svg><use href="#i-search"/></svg><input id="asset-search" type="search" placeholder="Buscar ativo ou conta" aria-label="Buscar ativo ou conta"><kbd>⌘ K</kbd></label>
-            <button class="icon-button notification-button" aria-label="Notificações" data-toast="Você está em dia. Nenhuma notificação nova."><svg><use href="#i-bell"/></svg><i></i></button>
-            <span class="topbar-divider"></span>
-            <button class="top-avatar" aria-label="Perfil de Gabriel" data-toast="Conta demonstrativa de Gabriel Cunha.">GC</button>
-          </div>
-        </header>
+      <div class="ticker" aria-label="Feito para comer sem pressa"><div class="ticker-track"><span>CHOCOLATE DE VERDADE</span><b>✳</b><span>FORNADA PEQUENA</span><b>✳</b><span>CAFÉ COM CALMA</span><b>✳</b><span>CHOCOLATE DE VERDADE</span><b>✳</b><span>FORNADA PEQUENA</span><b>✳</b><span>CAFÉ COM CALMA</span><b>✳</b></div></div>
 
-        <div class="page-wrap">
-          <section class="page-heading">
-            <div>
-              <div class="greeting"><span class="greeting-line"></span> QUARTA-FEIRA, 03 DE DEZEMBRO</div>
-              <h1>Seu patrimônio,<br><em>em perspectiva.</em></h1>
-              <p class="heading-copy">Uma visão mais clara do que você constrói todos os dias.</p>
-            </div>
-            <div class="heading-actions">
-              <button class="button button-quiet" id="export-report"><svg><use href="#i-download"/></svg> Exportar relatório</button>
-              <button class="button button-primary" id="add-asset"><svg><use href="#i-plus"/></svg> Adicionar ativo</button>
-            </div>
-          </section>
-
-          <section class="summary-grid" aria-label="Resumo patrimonial">
-            <article class="summary-card total-card">
-              <div class="card-topline"><span>Patrimônio total</span><button class="reveal-button" id="toggle-values" aria-label="Ocultar valores"><svg><use href="#i-eye"/></svg></button></div>
-              <div class="amount-row"><strong data-value="R$ 842.650,32">R$ 842.650,32</strong><span class="change-pill"><svg><use href="#i-arrow-up"/></svg> 7,24%</span></div>
-              <div class="summary-foot"><span>em relação ao último mês</span><span class="micro-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
-              <div class="total-glow"></div>
-            </article>
-            <article class="summary-card">
-              <div class="card-topline"><span>Renda passiva mensal</span><span class="metric-icon"><svg><use href="#i-arrow-up"/></svg></span></div>
-              <div class="amount-row"><strong data-value="R$ 4.180,00">R$ 4.180,00</strong><span class="small-positive">+ 5,8%</span></div>
-              <div class="summary-foot"><span>estimativa dos últimos 30 dias</span><span class="metric-caption">RECORRENTE</span></div>
-            </article>
-            <article class="summary-card">
-              <div class="card-topline"><span>Investido neste mês</span><span class="metric-icon gold"><svg><use href="#i-plus"/></svg></span></div>
-              <div class="amount-row"><strong data-value="R$ 12.400,00">R$ 12.400,00</strong><span class="neutral-pill">3 aportes</span></div>
-              <div class="summary-foot"><span>ritmo consistente com seu plano</span><span class="mini-progress"><i></i></span></div>
-            </article>
-          </section>
-
-          <section class="content-grid">
-            <article class="panel performance-panel">
-              <div class="panel-heading">
-                <div><span class="section-kicker">EVOLUÇÃO</span><h2>Seu patrimônio ao longo do tempo</h2><p>Acompanhe a trajetória do seu portfólio.</p></div>
-                <div class="range-tabs" role="group" aria-label="Período do gráfico">
-                  <button data-range="1M">1M</button><button data-range="3M">3M</button><button class="selected" data-range="6M">6M</button><button data-range="1A">1A</button><button data-range="Tudo">Tudo</button>
-                </div>
-              </div>
-              <div class="chart-summary"><div><span>Saldo no período</span><strong id="chart-total">R$ 842.650,32</strong></div><div class="chart-variation"><span class="chart-trend">↗ 7,24%</span><small>no período selecionado</small></div></div>
-              <div class="chart-container">
-                <div class="chart-y-labels"><span>850 mil</span><span>800 mil</span><span>750 mil</span><span>700 mil</span></div>
-                <svg class="performance-chart" viewBox="0 0 800 228" preserveAspectRatio="none" role="img" aria-label="Gráfico demonstrativo de evolução patrimonial">
-                  <defs><linearGradient id="areaFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#2d5147" stop-opacity=".20"/><stop offset="100%" stop-color="#2d5147" stop-opacity="0"/></linearGradient></defs>
-                  <g class="chart-grid"><path d="M0 18H800M0 68H800M0 118H800M0 168H800M0 218H800"/></g>
-                  <path id="chart-area" class="chart-area" d="M0 178 C38 169 48 151 88 160 S148 168 176 138 S232 146 264 126 S320 111 352 128 S407 101 440 107 S492 89 528 101 S576 77 616 88 S662 65 696 75 S752 48 800 38 L800 218 L0 218Z"/>
-                  <path id="chart-line" class="chart-line" d="M0 178 C38 169 48 151 88 160 S148 168 176 138 S232 146 264 126 S320 111 352 128 S407 101 440 107 S492 89 528 101 S576 77 616 88 S662 65 696 75 S752 48 800 38"/>
-                  <circle id="chart-point" cx="800" cy="38" r="5"/>
-                </svg>
-                <div class="chart-x-labels" id="chart-labels"><span>JUN</span><span>JUL</span><span>AGO</span><span>SET</span><span>OUT</span><span>NOV</span><span>DEZ</span></div>
-              </div>
-              <div class="chart-legend"><span><i class="legend-dot"></i> Patrimônio total</span><span class="chart-disclaimer">Valores demonstrativos para fins de apresentação</span></div>
-            </article>
-
-            <article class="panel allocation-panel">
-              <div class="panel-heading compact"><div><span class="section-kicker">DISTRIBUIÇÃO</span><h2>Alocação</h2></div><button class="more-button" aria-label="Mais opções" data-toast="Resumo demonstrativo da alocação.">···</button></div>
-              <div class="donut-wrap"><div class="donut-chart"><div class="donut-center"><span>CLASSE PRINCIPAL</span><strong>45<small>%</small></strong><small>Renda fixa</small></div></div></div>
-              <div class="allocation-list">
-                <div><span class="allocation-name"><i class="alloc-dot fixed"></i> Renda fixa</span><strong>45%</strong><small>R$ 379.192</small></div>
-                <div><span class="allocation-name"><i class="alloc-dot equities"></i> Ações</span><strong>28%</strong><small>R$ 235.942</small></div>
-                <div><span class="allocation-name"><i class="alloc-dot funds"></i> Fundos</span><strong>17%</strong><small>R$ 143.251</small></div>
-                <div><span class="allocation-name"><i class="alloc-dot cash"></i> Caixa</span><strong>10%</strong><small>R$ 84.265</small></div>
-              </div>
-              <button class="allocation-link" data-section="Investimentos">Ver composição completa <svg><use href="#i-chevron"/></svg></button>
-            </article>
-          </section>
-
-          <section class="lower-grid">
-            <article class="panel assets-panel">
-              <div class="panel-heading assets-heading"><div><span class="section-kicker">PORTFÓLIO</span><h2>Seus ativos</h2><p>Uma visão das posições da sua carteira.</p></div><button class="view-all" data-section="Investimentos">Ver todos <svg><use href="#i-chevron"/></svg></button></div>
-              <div class="table-wrap"><table><thead><tr><th>ATIVO</th><th>CLASSE</th><th>VALOR ATUAL</th><th>RENTABILIDADE</th><th></th></tr></thead><tbody id="asset-rows">
-                <tr data-search="tesouro selic renda fixa br tesouro"><td><span class="asset-id"><i class="asset-logo logo-tesouro">T</i><span><strong>Tesouro Selic 2029</strong><small>SELIC · 2029</small></span></span></td><td><span class="class-tag">Renda fixa</span></td><td class="table-value">R$ 186.430,00</td><td><span class="return-positive">+ 8,92%</span></td><td><button class="row-action" data-toast="Detalhes do Tesouro Selic 2029."><svg><use href="#i-chevron"/></svg></button></td></tr>
-                <tr data-search="itau itaú itub4 ações brasil"><td><span class="asset-id"><i class="asset-logo logo-itau">I</i><span><strong>Itaú Unibanco</strong><small>ITUB4 · B3</small></span></span></td><td><span class="class-tag equity-tag">Ações</span></td><td class="table-value">R$ 124.850,32</td><td><span class="return-positive">+ 12,40%</span></td><td><button class="row-action" data-toast="Detalhes da posição em Itaú Unibanco."><svg><use href="#i-chevron"/></svg></button></td></tr>
-                <tr data-search="btg pactual fundo imobiliário btlp11 fundos"><td><span class="asset-id"><i class="asset-logo logo-btg">B</i><span><strong>BTG Pactual Logística</strong><small>BTLG11 · FII</small></span></span></td><td><span class="class-tag fund-tag">Fundos</span></td><td class="table-value">R$ 98.400,00</td><td><span class="return-positive">+ 6,18%</span></td><td><button class="row-action" data-toast="Detalhes do fundo BTG Pactual Logística."><svg><use href="#i-chevron"/></svg></button></td></tr>
-                <tr data-search="weg ações indústria weg3"><td><span class="asset-id"><i class="asset-logo logo-weg">W</i><span><strong>WEG</strong><small>WEGE3 · B3</small></span></span></td><td><span class="class-tag equity-tag">Ações</span></td><td class="table-value">R$ 76.240,00</td><td><span class="return-negative">− 1,25%</span></td><td><button class="row-action" data-toast="Detalhes da posição em WEG."><svg><use href="#i-chevron"/></svg></button></td></tr>
-              </tbody></table><div class="empty-search" id="empty-search">Nenhum ativo encontrado para essa busca.</div></div>
-            </article>
-
-            <article class="panel activity-panel">
-              <div class="panel-heading compact"><div><span class="section-kicker">RECENTES</span><h2>Movimentações</h2></div><button class="more-button" aria-label="Mais opções" data-toast="Exibindo as movimentações mais recentes.">···</button></div>
-              <div class="activity-list" id="activity-list">
-                <div class="activity-item"><span class="activity-icon deposit"><svg><use href="#i-arrow-up"/></svg></span><div class="activity-copy"><strong>Aporte realizado</strong><small>Tesouro Selic 2029 · Hoje, 10:42</small></div><span class="activity-value">+ R$ 2.000,00</span></div>
-                <div class="activity-item"><span class="activity-icon dividend">R$</span><div class="activity-copy"><strong>Proventos recebidos</strong><small>Itaú Unibanco · 01 dez, 08:15</small></div><span class="activity-value">+ R$ 186,40</span></div>
-                <div class="activity-item"><span class="activity-icon movement"><svg><use href="#i-arrows"/></svg></span><div class="activity-copy"><strong>Transferência interna</strong><small>Conta principal · 28 nov, 14:06</small></div><span class="activity-value negative-value">− R$ 850,00</span></div>
-              </div>
-              <button class="activity-link" data-section="Movimentações">Ver movimentações <svg><use href="#i-chevron"/></svg></button>
-            </article>
-          </section>
-          <footer class="page-footer"><span>© 2026 Lume Capital</span><span>Projeto demonstrativo · Dados fictícios · Não é recomendação de investimento</span><button data-toast="Privacidade · Os dados exibidos são fictícios e não são transmitidos.">Privacidade</button></footer>
+      <section class="cookies-section" id="cookies">
+        <div class="section-intro"><div><span class="eyebrow dark-eyebrow">A VITRINE DA FORNADA</span><h2>Escolhe o seu.<br><em>Ou não escolhe.</em></h2></div><p>Todos feitos na nossa cozinha, em pequenos lotes. O difícil é parar no primeiro.</p><a class="all-cookies" href="#cookies">VER A FORNADA TODA <span>↗</span></a></div>
+        <div class="category-tabs" role="group" aria-label="Filtrar cookies"><button class="category-tab active" data-filter="todos">TUDO <sup>04</sup></button><button class="category-tab" data-filter="chocolate">CHOCOLATE</button><button class="category-tab" data-filter="especiais">DA CASA</button></div>
+        <div class="product-grid" id="product-grid">
+          <article class="product-card" data-category="chocolate" data-id="classico" data-name="O Clássico" data-price="14.00" data-image="0">
+            <div class="product-image image-classic"><span class="product-note">o de<br>sempre</span><button class="quick-add" aria-label="Adicionar O Clássico à sacola">+</button></div>
+            <div class="product-meta"><div><h3>O Clássico</h3><p>Chocolate ao leite, gotas sem miséria.</p></div><strong>R$ 14</strong></div><span class="product-tag">NÃO TEM ERRO</span>
+          </article>
+          <article class="product-card" data-category="especiais" data-id="pistache" data-name="Pistache & Branco" data-price="18.00" data-image="1">
+            <div class="product-image image-pistachio"><span class="product-note note-new">edição<br>da casa</span><button class="quick-add" aria-label="Adicionar Pistache e Branco à sacola">+</button></div>
+            <div class="product-meta"><div><h3>Pistache & Branco</h3><p>Pistache torrado, chocolate branco.</p></div><strong>R$ 18</strong></div><span class="product-tag tag-orange">O QUERIDINHO</span>
+          </article>
+          <article class="product-card" data-category="especiais" data-id="red-velvet" data-name="Red Velvet" data-price="16.00" data-image="2">
+            <div class="product-image image-red"><span class="product-note note-red">um caso<br>de amor</span><button class="quick-add" aria-label="Adicionar Red Velvet à sacola">+</button></div>
+            <div class="product-meta"><div><h3>Red Velvet</h3><p>Massa de cacau, chocolate branco.</p></div><strong>R$ 16</strong></div><span class="product-tag">FEITO NA CASA</span>
+          </article>
+          <article class="product-card" data-category="chocolate" data-id="duplo" data-name="Duplo Problema" data-price="16.00" data-image="3">
+            <div class="product-image image-double"><span class="product-note note-double">sem<br>moderação</span><button class="quick-add" aria-label="Adicionar Duplo Problema à sacola">+</button></div>
+            <div class="product-meta"><div><h3>Duplo Problema</h3><p>Cacau intenso, chocolate em dobro.</p></div><strong>R$ 16</strong></div><span class="product-tag tag-orange">SEM ECONOMIA</span>
+          </article>
         </div>
-      </main>
-    </div>
+        <div class="shipping-note"><span class="shipping-icon">✳</span><span>Na compra de 6 cookies, <strong>a gente banca o café.</strong></span><a href="#presentes">MONTAR UMA CAIXA ↗</a></div>
+      </section>
 
-    <div class="toast" id="toast" role="status" aria-live="polite"><span class="toast-check"><svg><use href="#i-check"/></svg></span><span id="toast-message">Ação concluída.</span></div>
+      <section class="story-section" id="historia">
+        <div class="story-photo"><img src="assets/cookie-hero.webp" alt="Detalhe de uma fornada artesanal, cookie partido com chocolate derretido" loading="lazy"><span class="photo-caption">DA NOSSA COZINHA,<br>COM UM TANTO DE BAGUNÇA.</span><span class="photo-circle" aria-hidden="true">MIOLO<br>DESDE<br>SEMPRE</span></div>
+        <div class="story-copy"><span class="eyebrow">A GENTE ACREDITA EM PAUSAS</span><h2>Tem dia que<br>precisa de um<br><em>cookie no meio.</em></h2><p>A Miolo começou com uma batedeira barulhenta, uma receita rabiscada e a vontade de fazer cookie como deveria ser: sem pressa, sem atalho e com chocolate de verdade.</p><p>Hoje a cozinha continua pequena. A fornada também. É assim que a gente gosta — massa descansada, forno quente e cada cookie saindo um pouquinho diferente.</p><a class="story-cta" href="#cookies">CONHEÇA A FORNADA <span>↗</span></a><svg class="story-doodle" viewBox="0 0 170 60" aria-hidden="true"><path d="M4 34c18-4 22-31 38-28 13 3-3 28 9 32 18 6 18-39 33-34 8 3-4 29 5 33 10 4 13-16 21-14 7 2 0 16 8 17 6 1 13-17 21-15 7 1 3 12 11 11 6-1 11-9 16-8"/><path d="M3 48c34 10 106 12 160-1"/></svg></div>
+      </section>
 
-    <dialog class="asset-dialog" id="asset-dialog">
-      <form id="asset-form" method="dialog">
-        <div class="dialog-header"><div><span class="section-kicker">NOVA POSIÇÃO</span><h2>Adicionar ativo</h2><p>Inclua um item demonstrativo à carteira.</p></div><button type="button" class="dialog-close" id="close-dialog" aria-label="Fechar"><svg><use href="#i-close"/></svg></button></div>
-        <label>Nome do ativo<input name="assetName" required maxlength="48" placeholder="Ex.: Fundo imobiliário XPTO" /></label>
-        <div class="form-row"><label>Ticker ou código<input name="ticker" maxlength="12" placeholder="Ex.: XPTO11" /></label><label>Classe<select name="assetClass"><option>Renda fixa</option><option>Ações</option><option>Fundos</option><option>Caixa</option></select></label></div>
-        <label>Valor atual<input name="amount" required inputmode="decimal" placeholder="Ex.: 15000,00" /></label>
-        <div class="dialog-note"><span class="advisor-dot"></span> Este formulário altera somente esta demonstração.</div>
-        <div class="dialog-actions"><button type="button" class="button button-quiet" id="cancel-dialog">Cancelar</button><button type="submit" class="button button-primary">Adicionar posição</button></div>
-      </form>
-    </dialog>
+      <section class="gift-section" id="presentes"><div class="gift-copy"><span class="eyebrow">PRESENTE BOM É PRESENTE COMESTÍVEL</span><h2>Leva uma caixa.<br><em>Vira visita querida.</em></h2><p>Uma seleção com 6 cookies, papel bonito e um bilhetinho escrito à mão. A caixa sai da cozinha pronta para fazer alguém feliz.</p><button class="button button-dark" id="gift-button">MONTAR UMA CAIXA <span>↗</span></button></div><div class="gift-art"><div class="gift-shadow"></div><div class="gift-box"><span>miolo</span><div class="box-ribbon"></div><small>6 COOKIES<br>FEITOS À MÃO</small></div><span class="gift-sticker">FEITO<br>COM CALMA</span><div class="gift-cookie"></div></div></section>
+
+      <section class="newsletter"><div class="newsletter-mark">✳</div><div><span class="eyebrow">CARTAS DA FORNADA</span><h2>Uma notícia boa<br>de vez em quando.</h2></div><form id="newsletter-form"><label for="email-input">Sem spam. Só fornada nova e uma surpresa de vez em quando.</label><div class="email-field"><input id="email-input" type="email" placeholder="Seu melhor e-mail" required><button type="submit" aria-label="Inscrever e-mail">↗</button></div></form></section>
+    </main>
+
+    <footer class="site-footer"><a class="wordmark footer-wordmark" href="#inicio"><span class="wordmark-cookie"><i></i><i></i><i></i><i></i><i></i></span><span class="wordmark-type">miolo<small>COOKIE CLUB</small></span></a><p>Feito no Rio. Comido onde der.</p><div class="footer-links"><a href="#cookies">COOKIES</a><a href="#historia">A COZINHA</a><a href="#presentes">PRESENTES</a><a href="#inicio">INSTAGRAM ↗</a></div><span class="copyright">© 2026 MIOLO COOKIE CLUB · UM PROJETO DEMONSTRATIVO</span></footer>
+
+    <div class="cart-backdrop" id="cart-backdrop"></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-label="Sacola de compras" aria-hidden="true">
+      <div class="cart-header"><div><span class="eyebrow dark-eyebrow">A ESCOLHA FOI BOA</span><h2>Sua sacola <span id="drawer-count">(0)</span></h2></div><button class="cart-close" id="close-cart" aria-label="Fechar sacola">×</button></div>
+      <div class="cart-items" id="cart-items"><div class="cart-empty"><span>🍪</span><strong>Tá vazia por enquanto.</strong><p>Tem cookie ali embaixo esperando por você.</p><button id="back-to-cookies">VER A FORNADA ↓</button></div></div>
+      <div class="cart-footer"><div class="cart-subtotal"><span>Subtotal</span><strong id="cart-total">R$ 0,00</strong></div><p>Frete calculado na próxima etapa.</p><button class="checkout-button" id="checkout-button">CONTINUAR PEDIDO <span>↗</span></button><small>Este é um protótipo visual. Nenhum pedido será enviado.</small></div>
+    </aside>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
   </body>
 </html>

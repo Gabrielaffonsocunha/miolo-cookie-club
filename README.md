@@ -1,41 +1,36 @@
-# Lume Capital
+# Miolo Cookie Club
 
-Dashboard front-end demonstrativo para uma plataforma premium de organização patrimonial. O projeto usa HTML semântico, CSS responsivo e JavaScript puro, com interações executadas localmente no navegador.
+Site demonstrativo de uma marca fictícia de cookies artesanais e café, criado com HTML, CSS e JavaScript puro. A direção visual usa fotografia de produto original para este projeto, paleta de forno e chocolate, tipografia expressiva e pequenos detalhes desenhados à mão.
 
-> Os valores, instituições e posições exibidos são fictícios. A aplicação não se conecta a bancos ou corretoras e não oferece recomendação de investimento.
+## O que dá para experimentar
 
-## Recursos
+- Vitrine de cookies com filtros por categoria.
+- Sacola lateral com inclusão, remoção e ajuste de quantidades.
+- Caixa presente demonstrativa.
+- Inscrição visual para novidades, sem envio de dados.
+- Layout adaptado para celular, tablet e desktop.
+- Acessibilidade básica para navegação por teclado e preferência por movimento reduzido.
 
-- Alternância entre períodos do gráfico patrimonial.
-- Pesquisa instantânea de ativos por nome, código ou classe.
-- Ocultação visual de valores para privacidade ao compartilhar a tela.
-- Formulário modal para adicionar uma posição demonstrativa e atualizar o total da carteira.
-- Exportação local das posições em CSV compatível com planilhas.
-- Navegação responsiva com menu lateral móvel e atalhos de teclado (`Ctrl/⌘ + K`).
-- Mensagens de retorno, estados vazios, acessibilidade por teclado e suporte a preferência por movimento reduzido.
+## Como abrir
 
-## Executar
-
-Não há dependências ou etapa de compilação. Abra `index.html` no navegador ou use um servidor estático local. Por exemplo:
+Abra `index.html` no navegador ou inicie um servidor estático na pasta do projeto:
 
 ```bash
 python -m http.server 8000
 ```
 
-Depois, acesse `http://localhost:8000`.
+Então acesse `http://localhost:8000`.
 
-## Estrutura
+## Arquivos
 
 ```text
-index.html   marcação e estrutura da aplicação
-styles.css   identidade visual, gráficos e layout responsivo
-app.js       interações e dados demonstrativos
+index.html                  estrutura e conteúdo
+styles.css                  identidade visual e comportamento responsivo
+app.js                      filtros, sacola e interações
+assets/cookie-hero.webp     foto principal demonstrativa
+assets/cookie-collection.webp fotos da vitrine
 ```
 
-## Tecnologias
+## Observações
 
-- HTML5
-- CSS3 (Grid, Flexbox, custom properties, SVG e media queries)
-- JavaScript moderno (DOM, eventos, `dialog`, `Blob`, `Intl.NumberFormat`)
-
-O gráfico é construído em SVG e os valores de exemplo ficam no próprio front-end. O projeto não usa framework, banco de dados ou serviço externo; somente as fontes tipográficas podem ser carregadas do Google Fonts, com fontes de sistema como alternativa.
+Miolo Cookie Club é uma marca fictícia criada para portfólio. Os produtos, preços e textos não representam uma loja real. A sacola não envia pedidos, e o formulário de novidades não transmite nem armazena e-mails. As fontes tipográficas são carregadas do Google Fonts; se estiver sem internet, o navegador usa fontes de fallback.
